@@ -1,0 +1,5 @@
+{
+  "name": "AI Gatekeeper Demo",
+  "description": "Automated Merge Request Auditing for GitLab with GCP and GitLab Duo integration.",
+  "requestFramePermissions": []
+}
